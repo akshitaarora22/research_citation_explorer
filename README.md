@@ -19,7 +19,7 @@ It enables exploration of research networks through:
 ### 🔎 Paper Exploration
 - View metadata (title, authors, year, citations, DOI, abstract)
 - Search papers by title
-- Resolve identifiers (DOI, arXiv, Semantic Scholar ID)
+- Resolve identifiers (Semantic Scholar ID)
 
 ### 📊 Graph-Based Insights
 - Full citation graph visualization

@@ -1,0 +1,64 @@
+{
+  "papers": [
+    {
+      "paperId": "P1",
+      "title": "Attention Is All You Need",
+      "authors": ["Ashish Vaswani", "Noam Shazeer", "Niki Parmar"],
+      "year": 2017,
+      "venue": "NeurIPS",
+      "abstract": "Introduces the Transformer architecture based entirely on attention mechanisms.",
+      "references": ["P2", "P3"],
+      "citationCount": 10000
+    },
+    {
+      "paperId": "P2",
+      "title": "Sequence to Sequence Learning with Neural Networks",
+      "authors": ["Ilya Sutskever", "Oriol Vinyals", "Quoc Le"],
+      "year": 2014,
+      "venue": "NeurIPS",
+      "abstract": "Classic seq2seq paper using recurrent neural networks.",
+      "references": ["P4"],
+      "citationCount": 8000
+    },
+    {
+      "paperId": "P3",
+      "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+      "authors": ["Dzmitry Bahdanau", "Kyunghyun Cho", "Yoshua Bengio"],
+      "year": 2015,
+      "venue": "ICLR",
+      "abstract": "Introduces attention for neural machine translation.",
+      "references": ["P4", "P5"],
+      "citationCount": 9000
+    },
+    {
+      "paperId": "P4",
+      "title": "Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation",
+      "authors": ["Kyunghyun Cho", "Bart van Merrienboer"],
+      "year": 2014,
+      "venue": "EMNLP",
+      "abstract": "Uses encoder-decoder models for translation phrase representations.",
+      "references": ["P6"],
+      "citationCount": 5000
+    },
+    {
+      "paperId": "P5",
+      "title": "Effective Approaches to Attention-based Neural Machine Translation",
+      "authors": ["Minh-Thang Luong", "Hieu Pham", "Christopher D. Manning"],
+      "year": 2015,
+      "venue": "EMNLP",
+      "abstract": "Extends and evaluates attention mechanisms for translation.",
+      "references": ["P4", "P6"],
+      "citationCount": 4500
+    },
+    {
+      "paperId": "P6",
+      "title": "A Neural Probabilistic Language Model",
+      "authors": ["Yoshua Bengio", "Réjean Ducharme"],
+      "year": 2003,
+      "venue": "JMLR",
+      "abstract": "Foundational neural language modeling paper.",
+      "references": [],
+      "citationCount": 12000
+    }
+  ]
+}
